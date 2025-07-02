@@ -8,7 +8,7 @@ const Footer = () => {
 
         <div>
           <img className='mb-5 w-40' src={assets.logo} alt="" />
-          <p className='w-full md:w-2/3 text-gray-600 leading-6'>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+          <p className='w-full md:w-2/3 text-gray-600 leading-6'>HealthSync is a comprehensive Hospital Management System designed to streamline patient care, staff coordination, and administrative efficiency.</p>
         </div>
 
         <div>
@@ -25,8 +25,8 @@ const Footer = () => {
           <p className='text-xl font-medium mb-5'>GET IN TOUCH</p>
           <ul className='flex flex-col gap-2 text-gray-600'>
           <li>📞 +91-6204837397</li>
-       <li>📧100anuragtiwari.dev@gmail.com</li>
-            <li>📍 1234 Health St, Wellness City</li>
+            <li>📧HealthSync@gamil.com</li>
+            <li>📍 1234 Health St, Dehra Dun</li>
           </ul>
         </div>
 
